@@ -79,5 +79,11 @@
     "aegean-game-license",
     "drm-free",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-08",
+  "archive_reason": "Project complete; archived at the owner's request",
+  "archive_repo": "AegeanWorks/Prism-Relay",
+  "archive_description": "[ARCHIVED] A neon light-routing puzzle game: rotate mirrors and splitters, split beams through prisms, fold space through portals, and charge every receiver across four episodes.",
+  "archive_origin": "projects/Prism-Relay"
 }
